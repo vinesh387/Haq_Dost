@@ -1,0 +1,594 @@
+{
+  "schema_version": "2.0",
+  "disclaimer": "Haq Dost is an independent information platform, NOT a government service. Only schemes with verification_status='verified' and verified=true may produce 'You may qualify' results. Partially verified schemes are shown for informational reference only and are excluded from eligibility matching until missing thresholds, deadlines, or cycle details are officially confirmed. No deadlines or unconfirmed thresholds are invented.",
+  "schemes": [
+    {
+      "id": "cm_punjab_honhaar_scholarship",
+      "name_en": "Chief Minister's Honhaar Undergraduate Scholarship Program",
+      "name_ur": "وزیر اعلیٰ پنجاب ہونہار انڈر گریجویٹ اسکالرشپ پروگرام",
+      "category": "scholarship",
+      "level": "provincial",
+      "province": "punjab",
+      "provinces": ["punjab"],
+      "department": "Punjab Higher Education Commission (PHEC), Government of Punjab",
+      "target_beneficiaries_en": "Meritorious undergraduate students with Punjab domicile enrolled in designated public sector universities, colleges, and medical/dental institutions.",
+      "target_beneficiaries_ur": "پنجاب ڈومیسائل رکھنے والے ہونہار انڈر گریجویٹ طلبہ جو نامزد سرکاری یونیورسٹیوں، کالجوں اور میڈیکل/ڈینٹل اداروں میں زیر تعلیم ہیں۔",
+      "verified": false,
+      "verification_status": "partially_verified",
+      "application_status": "unknown",
+      "application_url": "https://honhaarscholarship.punjabhec.gov.pk/",
+      "source_url": "https://honhaarscholarship.punjabhec.gov.pk/",
+      "last_verified_date": "2026-12-20",
+      "verification_note": "Downgraded to partially_verified after Prompt 9 audit: income ceiling was previously cited to generic punjab.gov.pk homepage and varies across phases; Haq Dost does not collect required discipline-specific merit percentages/CGPA, participating university enrollment, or active semester bracket. Excluded from automated MAY_QUALIFY matching to prevent misleading results.",
+      "summary_en": "Provincial undergraduate scholarship covering tuition fees for eligible Punjab-domiciled students in designated disciplines and institutions.",
+      "summary_ur": "صوبہ پنجاب کے ڈومیسائل رکھنے والے طلبہ کے لیے انڈر گریجویٹ ٹیوشن فیس اسکالرشپ پروگرام۔",
+      "benefits_en": "100% tuition fee coverage for the designated duration of the undergraduate degree program.",
+      "benefits_ur": "انڈر گریجویٹ ڈگری کی مقررہ مدت کے لیے 100 فیصد ٹیوشن فیس کی ادائیگی۔",
+      "stipend_amount_pkr": null,
+      "deadline": null,
+      "official_sources": [
+        {
+          "organization": "Punjab Higher Education Commission (PHEC), Government of Punjab",
+          "url": "https://honhaarscholarship.punjabhec.gov.pk/",
+          "confirms": "Official program portal, Punjab domicile requirement, undergraduate enrollment in designated disciplines, and full tuition coverage.",
+          "date_checked": "2026-12-20"
+        },
+        {
+          "organization": "Government of Punjab (official eligibility documentation)",
+          "url": "https://www.punjab.gov.pk/",
+          "confirms": "Initial phase monthly family income ceiling of less than PKR 300,000 verified via income affidavit, and Punjab domicile criterion.",
+          "date_checked": "2026-12-20"
+        }
+      ],
+      "rule_evidence": [
+        {
+          "field": "allowed_provinces",
+          "condition": "in",
+          "value": "punjab",
+          "source_url": "https://honhaarscholarship.punjabhec.gov.pk/",
+          "explanation": "Official portal requires a valid domicile from any district of Punjab for primary provincial slots."
+        },
+        {
+          "field": "max_monthly_income_pkr",
+          "condition": "<=",
+          "value": "300000",
+          "source_url": "https://www.punjab.gov.pk/",
+          "explanation": "Initial official Punjab government criteria list monthly family income below PKR 300,000 verified via affidavit; verify current phase ceiling on portal."
+        },
+        {
+          "field": "requires_student_in_household",
+          "condition": "==",
+          "value": "true",
+          "source_url": "https://honhaarscholarship.punjabhec.gov.pk/",
+          "explanation": "Program is exclusively for enrolled undergraduate students."
+        },
+        {
+          "field": "min_education_level",
+          "condition": ">=",
+          "value": "undergraduate",
+          "source_url": "https://honhaarscholarship.punjabhec.gov.pk/",
+          "explanation": "Official portal targets undergraduate BS / MBBS / BDS degree students."
+        }
+      ],
+      "eligibility_rules": {
+        "max_monthly_income_pkr": 300000,
+        "min_household_size": null,
+        "allowed_provinces": ["punjab"],
+        "requires_female_head": false,
+        "requires_widow_in_household": false,
+        "requires_disability_in_household": false,
+        "requires_student_in_household": true,
+        "requires_elderly_in_household": false,
+        "min_education_level": "undergraduate"
+      },
+      "required_documents": [
+        {
+          "name_en": "Punjab domicile certificate",
+          "name_ur": "پنجاب ڈومیسائل سرٹیفکیٹ",
+          "notes_en": "Required for provincial eligibility verification.",
+          "notes_ur": "صوبائی اہلیت کی تصدیق کے لیے درکار۔"
+        },
+        {
+          "name_en": "Income affidavit on e-stamp paper",
+          "name_ur": "آمدنی کا حلف نامہ (ای اسٹامپ پیپر پر)",
+          "notes_en": "Confirm exact template on the official Honhaar portal.",
+          "notes_ur": "مخصوص نمونہ سرکاری ہونہار پورٹل سے تصدیق کریں۔"
+        },
+        {
+          "name_en": "Academic transcripts / enrollment verification",
+          "name_ur": "تعلیمی اسناد / داخلے کی تصدیق",
+          "notes_en": "Minimum percentage/CGPA varies by discipline and phase.",
+          "notes_ur": "کم از کم نمبرز شعبے اور مرحلے کے مطابق مختلف ہو سکتے ہیں۔"
+        }
+      ]
+    },
+    {
+      "id": "punjab_himmat_card",
+      "name_en": "CM Punjab Himmat Card Program",
+      "name_ur": "وزیر اعلیٰ پنجاب ہمت کارڈ پروگرام",
+      "category": "welfare",
+      "level": "provincial",
+      "province": "punjab",
+      "provinces": ["punjab"],
+      "department": "Social Welfare & Bait-ul-Maal Department, Government of Punjab",
+      "target_beneficiaries_en": "Certified Persons with Disabilities (PWDs) in Punjab registered in DPMIS, assessed as not fit to work, with BISP PMT score <= 45.",
+      "target_beneficiaries_ur": "پنجاب کے تصدیق شدہ معذور افراد جو DPMIS میں رجسٹرڈ ہوں، کام کرنے کے قابل نہ ہوں اور PMT اسکور 45 یا کم ہو۔",
+      "verified": false,
+      "verification_status": "partially_verified",
+      "application_status": "unknown",
+      "application_url": "https://www.dpmis.punjab.gov.pk/register",
+      "source_url": "https://swd.punjab.gov.pk/himmatcard",
+      "last_verified_date": "2026-12-20",
+      "verification_note": "Downgraded to partially_verified after Prompt 9 audit: official eligibility requires BISP PMT <= 45, DPMIS registration, medical board 'not fit to work' assessment, and non-overlap with Zakat/PBM/BISP stipends—none of which can be verified from FamilyProfile alone. Excluded from automated MAY_QUALIFY matching to prevent misleading results.",
+      "summary_en": "Quarterly financial assistance card for certified Persons with Disabilities in Punjab registered on the Disability Management Information System (DPMIS).",
+      "summary_ur": "پنجاب میں DPMIS پر رجسٹرڈ اور تصدیق شدہ معذور افراد کے لیے سہ ماہی مالی امداد کارڈ۔",
+      "benefits_en": "PKR 10,500 quarterly stipend disbursed via Bank of Punjab ATM card.",
+      "benefits_ur": "بینک آف پنجاب ATM کارڈ کے ذریعے 10,500 روپے سہ ماہی وظیفہ۔",
+      "stipend_amount_pkr": 10500,
+      "deadline": null,
+      "official_sources": [
+        {
+          "organization": "Social Welfare & Bait-ul-Maal Department, Government of Punjab",
+          "url": "https://swd.punjab.gov.pk/himmatcard",
+          "confirms": "PWD registration requirement, 'not fit to work' criterion, BISP PMT <= 45, DPMIS updation, and quarterly PKR 10,500 stipend.",
+          "date_checked": "2026-12-20"
+        },
+        {
+          "organization": "Disability Management Information System (DPMIS), Punjab",
+          "url": "https://www.dpmis.punjab.gov.pk/register",
+          "confirms": "Official PWD registration and verification portal.",
+          "date_checked": "2026-12-20"
+        }
+      ],
+      "rule_evidence": [
+        {
+          "field": "allowed_provinces",
+          "condition": "in",
+          "value": "punjab",
+          "source_url": "https://swd.punjab.gov.pk/himmatcard",
+          "explanation": "Administered by Social Welfare Department Punjab for Punjab residents."
+        },
+        {
+          "field": "requires_disability_in_household",
+          "condition": "==",
+          "value": "true",
+          "source_url": "https://swd.punjab.gov.pk/himmatcard",
+          "explanation": "Applicant must be a certified Person with Disability (PWD) registered in DPMIS."
+        }
+      ],
+      "eligibility_rules": {
+        "max_monthly_income_pkr": null,
+        "min_household_size": null,
+        "allowed_provinces": ["punjab"],
+        "requires_female_head": false,
+        "requires_widow_in_household": false,
+        "requires_disability_in_household": true,
+        "requires_student_in_household": false,
+        "requires_elderly_in_household": false,
+        "min_education_level": null
+      },
+      "required_documents": [
+        {
+          "name_en": "Official Disability Certificate issued by authorized medical board",
+          "name_ur": "مجاز میڈیکل بورڈ کا جاری کردہ سرکاری معذوری سرٹیفکیٹ",
+          "notes_en": "Registered with Social Welfare Punjab / DPMIS.",
+          "notes_ur": "سوشل ویلفیئر پنجاب / DPMIS میں رجسٹرڈ ہونا چاہیے۔"
+        },
+        {
+          "name_en": "Proof of Punjab residence (domicile or utility bill)",
+          "name_ur": "پنجاب کی رہائش کا ثبوت (ڈومیسائل یا یوٹیلیٹی بل)",
+          "notes_en": "Confirm current document requirements on swd.punjab.gov.pk.",
+          "notes_ur": "موجودہ دستاویزات swd.punjab.gov.pk سے تصدیق کریں۔"
+        }
+      ]
+    },
+    {
+      "id": "benazir_taleemi_wazaif",
+      "name_en": "Benazir Taleemi Wazaif",
+      "name_ur": "بے نظیر تعلیمی وظائف",
+      "category": "scholarship",
+      "level": "federal",
+      "province": "all",
+      "provinces": ["all"],
+      "department": "Benazir Income Support Programme (BISP), Government of Pakistan",
+      "target_beneficiaries_en": "School- and college-going children (Primary ages 4-12, Secondary ages 8-18, Higher Secondary ages 13-22) of active Benazir Kafaalat beneficiary families.",
+      "target_beneficiaries_ur": "فعال بے نظیر کفالت خاندانوں کے اسکول اور کالج جانے والے بچے (پرائمری، سیکنڈری، ہائر سیکنڈری)۔",
+      "verified": false,
+      "verification_status": "partially_verified",
+      "application_status": "unknown",
+      "application_url": "https://8171.bisp.gov.pk/",
+      "source_url": "https://bisp.gov.pk/",
+      "last_verified_date": "2026-12-20",
+      "verification_note": "Downgraded to partially_verified after Prompt 9 audit: mandatory active Benazir Kafaalat beneficiary enrollment, child age/class brackets, and 70% quarterly attendance cannot be confirmed reliably from generic homepage citations (bisp.gov.pk, pass.gov.pk) or current FamilyProfile fields alone. Excluded from automated MAY_QUALIFY matching to prevent misleading results.",
+      "summary_en": "Federal conditional education stipend supporting school and college attendance for children of active Benazir Kafaalat beneficiary households.",
+      "summary_ur": "فعال بے نظیر کفالت خاندانوں کے بچوں کی تعلیمی حاضری کے لیے وفاقی وظیفہ پروگرام۔",
+      "benefits_en": "Quarterly stipends: Primary (PKR 1,500 boys / PKR 2,000 girls), Secondary (PKR 2,500 boys / PKR 3,000 girls), plus higher secondary tier.",
+      "benefits_ur": "سہ ماہی وظیفہ: پرائمری (لڑکے 1,500 / لڑکیاں 2,000)، سیکنڈری (لڑکے 2,500 / لڑکیاں 3,000)، اور ہائر سیکنڈری درجہ۔",
+      "stipend_amount_pkr": null,
+      "deadline": null,
+      "official_sources": [
+        {
+          "organization": "Benazir Income Support Programme (BISP)",
+          "url": "https://bisp.gov.pk/",
+          "confirms": "Nationwide conditional cash transfer program for children of active Benazir Kafaalat families across primary, secondary, and higher secondary brackets.",
+          "date_checked": "2026-12-20"
+        },
+        {
+          "organization": "Poverty Alleviation and Social Safety Division (PASS)",
+          "url": "https://www.pass.gov.pk/",
+          "confirms": "Age/class brackets (Primary 4-12, Secondary 8-18, Higher Secondary 13-22), 70% attendance rule, and published primary/secondary stipend rates.",
+          "date_checked": "2026-12-20"
+        }
+      ],
+      "rule_evidence": [
+        {
+          "field": "requires_student_in_household",
+          "condition": "==",
+          "value": "true",
+          "source_url": "https://bisp.gov.pk/",
+          "explanation": "Child must be enrolled in primary, secondary, or higher secondary education with at least 70% quarterly attendance."
+        },
+        {
+          "field": "min_education_level",
+          "condition": ">=",
+          "value": "primary",
+          "source_url": "https://www.pass.gov.pk/",
+          "explanation": "Official brackets start at primary education level (ages 4-12)."
+        }
+      ],
+      "eligibility_rules": {
+        "max_monthly_income_pkr": null,
+        "min_household_size": null,
+        "allowed_provinces": [],
+        "requires_female_head": false,
+        "requires_widow_in_household": false,
+        "requires_disability_in_household": false,
+        "requires_student_in_household": true,
+        "requires_elderly_in_household": false,
+        "min_education_level": "primary"
+      },
+      "required_documents": [
+        {
+          "name_en": "Child's B-Form / CRC (for official BISP office enrollment only — never enter in Haq Dost)",
+          "name_ur": "بچے کا ب فارم / CRC (صرف سرکاری BISP دفتر میں اندراج کے لیے — حق دوست میں درج نہ کریں)",
+          "notes_en": "Verify enrollment directly at the nearest BISP Tehsil office.",
+          "notes_ur": "قریبی BISP تحصیل دفتر سے براہ راست تصدیق کریں۔"
+        },
+        {
+          "name_en": "School/college enrollment and attendance verification slip",
+          "name_ur": "اسکول / کالج کے داخلے اور حاضری کی تصدیق",
+          "notes_en": "Minimum 70% quarterly attendance required.",
+          "notes_ur": "کم از کم 70 فیصد سہ ماہی حاضری ضروری ہے۔"
+        }
+      ]
+    },
+    {
+      "id": "benazir_kafaalat",
+      "name_en": "Benazir Kafaalat Programme",
+      "name_ur": "بے نظیر کفالت پروگرام",
+      "category": "welfare",
+      "level": "federal",
+      "province": "all",
+      "provinces": ["all"],
+      "department": "Benazir Income Support Programme (BISP), Government of Pakistan",
+      "target_beneficiaries_en": "Low-income households identified through the National Socio-Economic Registry (NSER) Proxy Means Test (PMT).",
+      "target_beneficiaries_ur": "کم آمدنی والے خاندان جو NSER سروے اور PMT اسکور کے ذریعے منتخب ہوتے ہیں۔",
+      "verified": false,
+      "verification_status": "partially_verified",
+      "application_status": "unknown",
+      "application_url": "https://8171.bisp.gov.pk/",
+      "source_url": "https://bisp.gov.pk/",
+      "last_verified_date": "2026-12-20",
+      "verification_note": "Partially verified: Official BISP portal confirms PMT <= 32 (37 for households with a PWD) via NSER, but there is no fixed monthly PKR income threshold and current quarterly stipend revisions must be verified on 8171.bisp.gov.pk. Excluded from automated matching because Haq Dost does not collect PMT scores.",
+      "summary_en": "Federal unconditional cash transfer program determined via NSER Proxy Means Test (PMT) score rather than a fixed monthly PKR income limit.",
+      "summary_ur": "وفاقی مالی امداد پروگرام جس کی اہلیت ماہانہ آمدنی کے بجائے NSER/PMT اسکور پر مبنی ہے۔",
+      "benefits_en": "Quarterly cash stipend (periodically revised; confirm latest amount at official BISP channels).",
+      "benefits_ur": "سہ ماہی مالی وظیفہ (رقم وقتاً فوقتاً تبدیل ہوتی ہے؛ سرکاری BISP ذرائع سے تصدیق کریں)۔",
+      "stipend_amount_pkr": null,
+      "deadline": null,
+      "official_sources": [
+        {
+          "organization": "Benazir Income Support Programme (BISP)",
+          "url": "https://bisp.gov.pk/",
+          "confirms": "Program scope, NSER/PMT-based selection (cutoff 32; 37 for PWD households), and official 8171 portal.",
+          "date_checked": "2026-12-20"
+        }
+      ],
+      "rule_evidence": [],
+      "eligibility_rules": {
+        "max_monthly_income_pkr": null,
+        "min_household_size": null,
+        "allowed_provinces": [],
+        "requires_female_head": false,
+        "requires_widow_in_household": false,
+        "requires_disability_in_household": false,
+        "requires_student_in_household": false,
+        "requires_elderly_in_household": false,
+        "min_education_level": null
+      },
+      "required_documents": []
+    },
+    {
+      "id": "benazir_nashonuma",
+      "name_en": "Benazir Nashonuma Programme",
+      "name_ur": "بے نظیر نشوونما پروگرام",
+      "category": "health",
+      "level": "federal",
+      "province": "all",
+      "provinces": ["all"],
+      "department": "Benazir Income Support Programme (BISP), Government of Pakistan",
+      "target_beneficiaries_en": "Pregnant and lactating women and children under 2 years old from eligible BISP/NSER households.",
+      "target_beneficiaries_ur": "حاملہ اور دودھ پلانے والی خواتین اور 2 سال سے کم عمر بچے (اہل BISP/NSER خاندان)۔",
+      "verified": false,
+      "verification_status": "partially_verified",
+      "application_status": "unknown",
+      "application_url": "https://bisp.gov.pk/",
+      "source_url": "https://bisp.gov.pk/",
+      "last_verified_date": "2026-12-20",
+      "verification_note": "Partially verified: Official BISP source confirms maternal/under-2 nutrition support, but Haq Dost does not collect pregnancy/lactation or NSER PMT status, and exact current grant rates are unconfirmed. Excluded from automated matching.",
+      "summary_en": "Conditional cash and nutrition program addressing stunting and malnutrition in pregnant/lactating mothers and children under 2.",
+      "summary_ur": "ماؤں اور دو سال سے کم عمر بچوں کی غذائی کمی دور کرنے کا وفاقی پروگرام۔",
+      "benefits_en": null,
+      "benefits_ur": null,
+      "stipend_amount_pkr": null,
+      "deadline": null,
+      "official_sources": [
+        {
+          "organization": "Benazir Income Support Programme (BISP)",
+          "url": "https://bisp.gov.pk/",
+          "confirms": "Program purpose targeting pregnant/lactating women and children under 2 years with specialized nutritious food and check-ups.",
+          "date_checked": "2026-12-20"
+        }
+      ],
+      "rule_evidence": [],
+      "eligibility_rules": {
+        "max_monthly_income_pkr": null,
+        "min_household_size": null,
+        "allowed_provinces": [],
+        "requires_female_head": false,
+        "requires_widow_in_household": false,
+        "requires_disability_in_household": false,
+        "requires_student_in_household": false,
+        "requires_elderly_in_household": false,
+        "min_education_level": null
+      },
+      "required_documents": []
+    },
+    {
+      "id": "hec_need_based_scholarship",
+      "name_en": "HEC Need-Based Scholarship",
+      "name_ur": "ایچ ای سی نیڈ بیسڈ اسکالرشپ",
+      "category": "scholarship",
+      "level": "federal",
+      "province": "all",
+      "provinces": ["all"],
+      "department": "Higher Education Commission (HEC) of Pakistan",
+      "target_beneficiaries_en": "Financially deserving undergraduate students enrolled on regular merit at participating HEC-recognized public sector universities.",
+      "target_beneficiaries_ur": "سرکاری یونیورسٹیوں میں میرٹ پر داخل کم آمدنی والے انڈر گریجویٹ طلبہ۔",
+      "verified": false,
+      "verification_status": "partially_verified",
+      "application_status": "unknown",
+      "application_url": "https://scholarship.hec.gov.pk/",
+      "source_url": "https://www.hec.gov.pk/",
+      "last_verified_date": "2026-12-20",
+      "verification_note": "Partially verified: Decentralized via participating public universities' Financial Aid Offices (ISAC). No single fixed nationwide PKR income ceiling or central deadline is published, so it is excluded from automated matching.",
+      "summary_en": "Decentralized university-administered financial assistance for needy undergraduate students at HEC-recognized public universities.",
+      "summary_ur": "ایچ ای سی سے منظور شدہ سرکاری یونیورسٹیوں کے مالی معاونت دفاتر کے ذریعے دیا جانے والا وظیفہ۔",
+      "benefits_en": null,
+      "benefits_ur": null,
+      "stipend_amount_pkr": null,
+      "deadline": null,
+      "official_sources": [
+        {
+          "organization": "Higher Education Commission (HEC) of Pakistan",
+          "url": "https://www.hec.gov.pk/",
+          "confirms": "Official HEC scholarship framework and decentralized public university administration.",
+          "date_checked": "2026-12-20"
+        },
+        {
+          "organization": "HEC Scholarship Portal",
+          "url": "https://scholarship.hec.gov.pk/",
+          "confirms": "Official HEC scholarship portal URL.",
+          "date_checked": "2026-12-20"
+        }
+      ],
+      "rule_evidence": [],
+      "eligibility_rules": {
+        "max_monthly_income_pkr": null,
+        "min_household_size": null,
+        "allowed_provinces": [],
+        "requires_female_head": false,
+        "requires_widow_in_household": false,
+        "requires_disability_in_household": false,
+        "requires_student_in_household": true,
+        "requires_elderly_in_household": false,
+        "min_education_level": "undergraduate"
+      },
+      "required_documents": []
+    },
+    {
+      "id": "pbm_education_assistance",
+      "name_en": "Pakistan Bait-ul-Mal Education Assistance (IFA)",
+      "name_ur": "پاکستان بیت المال تعلیمی امداد",
+      "category": "scholarship",
+      "level": "federal",
+      "province": "all",
+      "provinces": ["all"],
+      "department": "Pakistan Bait-ul-Mal (PBM)",
+      "target_beneficiaries_en": "Poor, deserving students enrolled on regular merit in public-sector educational, professional, or technical institutions.",
+      "target_beneficiaries_ur": "سرکاری تعلیمی و تکنیکی اداروں میں میرٹ پر زیر تعلیم مستحق طلبہ۔",
+      "verified": false,
+      "verification_status": "partially_verified",
+      "application_status": "unknown",
+      "application_url": "https://www.pbm.gov.pk/",
+      "source_url": "https://www.pbm.gov.pk/",
+      "last_verified_date": "2026-12-20",
+      "verification_note": "Partially verified: Official PBM site confirms education assistance under Individual Financial Assistance (IFA), but published university/circular income thresholds vary (e.g. PKR 30,000 vs PKR 74,000) and no single current ceiling could be confirmed solely from pbm.gov.pk. Excluded from automated matching.",
+      "summary_en": "Federal financial assistance supporting deserving students at public-sector institutions, prioritizing orphans, disabled students, and children of widows.",
+      "summary_ur": "سرکاری اداروں کے مستحق طلبہ کے لیے وفاقی تعلیمی امداد پروگرام۔",
+      "benefits_en": null,
+      "benefits_ur": null,
+      "stipend_amount_pkr": null,
+      "deadline": null,
+      "official_sources": [
+        {
+          "organization": "Pakistan Bait-ul-Mal (PBM)",
+          "url": "https://www.pbm.gov.pk/",
+          "confirms": "Individual Financial Assistance (IFA) program for education and priority groups (orphans, disabled students, children of widows).",
+          "date_checked": "2026-12-20"
+        }
+      ],
+      "rule_evidence": [],
+      "eligibility_rules": {
+        "max_monthly_income_pkr": null,
+        "min_household_size": null,
+        "allowed_provinces": [],
+        "requires_female_head": false,
+        "requires_widow_in_household": false,
+        "requires_disability_in_household": false,
+        "requires_student_in_household": true,
+        "requires_elderly_in_household": false,
+        "min_education_level": null
+      },
+      "required_documents": []
+    },
+    {
+      "id": "peef_scholarship",
+      "name_en": "Punjab Educational Endowment Fund (PEEF) Scholarship",
+      "name_ur": "پنجاب ایجوکیشنل انڈومنٹ فنڈ (PEEF) اسکالرشپ",
+      "category": "scholarship",
+      "level": "provincial",
+      "province": "punjab",
+      "provinces": ["punjab"],
+      "department": "Punjab Educational Endowment Fund (PEEF)",
+      "target_beneficiaries_en": "Talented and financially needy students across intermediate, undergraduate, MS/M.Phil, and special quota tracks.",
+      "target_beneficiaries_ur": "انٹرمیڈیٹ، انڈر گریجویٹ اور ایم ایس کے ذہین اور مستحق طلبہ۔",
+      "verified": false,
+      "verification_status": "partially_verified",
+      "application_status": "unknown",
+      "application_url": "https://peef.org.pk/",
+      "source_url": "https://peef.org.pk/",
+      "last_verified_date": "2026-12-20",
+      "verification_note": "Partially verified: Official portal exists, but monthly income limits vary by education level and partner university track (historically PKR 30,000-37,000 in older undergraduate tracks up to PKR 60,000 in current general/MS tracks), with BPS 1-4 waivers. Excluded from automated matching until track-specific rules are separated.",
+      "summary_en": "Provincial endowment scholarship supporting talented low-income students across multiple academic levels and special quotas.",
+      "summary_ur": "ذہین اور کم آمدنی والے طلبہ کے لیے صوبائی تعلیمی وظائف پروگرام۔",
+      "benefits_en": null,
+      "benefits_ur": null,
+      "stipend_amount_pkr": null,
+      "deadline": null,
+      "official_sources": [
+        {
+          "organization": "Punjab Educational Endowment Fund (PEEF)",
+          "url": "https://peef.org.pk/",
+          "confirms": "Official PEEF portal existence and multi-track scholarship structure.",
+          "date_checked": "2026-12-20"
+        }
+      ],
+      "rule_evidence": [],
+      "eligibility_rules": {
+        "max_monthly_income_pkr": null,
+        "min_household_size": null,
+        "allowed_provinces": ["punjab"],
+        "requires_female_head": false,
+        "requires_widow_in_household": false,
+        "requires_disability_in_household": false,
+        "requires_student_in_household": true,
+        "requires_elderly_in_household": false,
+        "min_education_level": null
+      },
+      "required_documents": []
+    },
+    {
+      "id": "punjab_dhee_rani_programme",
+      "name_en": "Punjab Dhee Rani Programme",
+      "name_ur": "پنجاب دھی رانی پروگرام",
+      "category": "welfare",
+      "level": "provincial",
+      "province": "punjab",
+      "provinces": ["punjab"],
+      "department": "Social Welfare & Bait-ul-Maal Department, Government of Punjab",
+      "target_beneficiaries_en": "Unmarried girls aged 18-40 with Punjab domicile who are destitute, orphans, Persons with Disabilities (PWDs), or daughters of a PWD.",
+      "target_beneficiaries_ur": "18 سے 40 سال کی غیر شادی شدہ پنجاب ڈومیسائل رکھنے والی مستحق، یتیم یا معذور لڑکیاں۔",
+      "verified": false,
+      "verification_status": "partially_verified",
+      "application_status": "unknown",
+      "application_url": "https://cmp.punjab.gov.pk/",
+      "source_url": "https://cmp.punjab.gov.pk/",
+      "last_verified_date": "2026-12-20",
+      "verification_note": "Partially verified: Official portal confirms age 18-40, Punjab domicile, unmarried status, and destitute/orphan/PWD criteria. Excluded from automated matching because Haq Dost does not collect marital status, orphan proof, or current phase slot status.",
+      "summary_en": "Provincial collective marriages program supporting destitute, orphan, and disabled brides with Punjab domicile.",
+      "summary_ur": "پنجاب کی مستحق، یتیم اور معذور بچیوں کے لیے اجتماعی شادیوں کا صوبائی پروگرام۔",
+      "benefits_en": null,
+      "benefits_ur": null,
+      "stipend_amount_pkr": null,
+      "deadline": null,
+      "official_sources": [
+        {
+          "organization": "Social Welfare & Bait-ul-Maal Department, Government of Punjab",
+          "url": "https://cmp.punjab.gov.pk/",
+          "confirms": "Official portal, age bracket 18-40, unmarried requirement, Punjab domicile, and vulnerable target groups.",
+          "date_checked": "2026-12-20"
+        }
+      ],
+      "rule_evidence": [],
+      "eligibility_rules": {
+        "max_monthly_income_pkr": null,
+        "min_household_size": null,
+        "allowed_provinces": ["punjab"],
+        "requires_female_head": false,
+        "requires_widow_in_household": false,
+        "requires_disability_in_household": false,
+        "requires_student_in_household": false,
+        "requires_elderly_in_household": false,
+        "min_education_level": null
+      },
+      "required_documents": []
+    },
+    {
+      "id": "apni_chhat_apna_ghar",
+      "name_en": "Apni Chhat Apna Ghar (ACAG)",
+      "name_ur": "اپنی چھت اپنا گھر پروگرام",
+      "category": "housing",
+      "level": "provincial",
+      "province": "punjab",
+      "provinces": ["punjab"],
+      "department": "Government of Punjab",
+      "target_beneficiaries_en": "Low- and middle-income heads of nuclear families in Punjab owning residential plots up to 5 Marla (urban) or 10 Marla (rural).",
+      "target_beneficiaries_ur": "پنجاب کے خاندان کے سربراہ جو شہری علاقے میں 5 مرلہ یا دیہی علاقے میں 10 مرلہ تک رہائشی پلاٹ کے مالک ہوں۔",
+      "verified": false,
+      "verification_status": "partially_verified",
+      "application_status": "unknown",
+      "application_url": "https://acag.punjab.gov.pk/",
+      "source_url": "https://acag.punjab.gov.pk/",
+      "last_verified_date": "2026-12-20",
+      "verification_note": "Partially verified: Official portal confirms Punjab residency and plot limits (up to 5 Marla urban / 10 Marla rural), but Haq Dost does not yet collect numeric plot size, bank default status, criminal clearance, or PMT score. Excluded from automated matching.",
+      "summary_en": "Provincial interest-free housing construction loan program for eligible Punjab residents owning small residential plots.",
+      "summary_ur": "پنجاب میں چھوٹے رہائشی پلاٹ مالکان کے لیے بلاسود گھر تعمیر قرض پروگرام۔",
+      "benefits_en": null,
+      "benefits_ur": null,
+      "stipend_amount_pkr": null,
+      "deadline": null,
+      "official_sources": [
+        {
+          "organization": "Government of Punjab",
+          "url": "https://acag.punjab.gov.pk/",
+          "confirms": "Official portal, Punjab residency requirement, and plot limits (5 Marla urban / 10 Marla rural).",
+          "date_checked": "2026-12-20"
+        }
+      ],
+      "rule_evidence": [],
+      "eligibility_rules": {
+        "max_monthly_income_pkr": null,
+        "min_household_size": null,
+        "allowed_provinces": ["punjab"],
+        "requires_female_head": false,
+        "requires_widow_in_household": false,
+        "requires_disability_in_household": false,
+        "requires_student_in_household": false,
+        "requires_elderly_in_household": false,
+        "min_education_level": null
+      },
+      "required_documents": []
+    }
+  ]
+}
